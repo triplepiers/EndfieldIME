@@ -1,5 +1,0 @@
-EXPORTS
-	DllGetClassObject = endfieldimex64.dll.DllGetClassObject
-	DllCanUnloadNow = endfieldimex64.dll.DllCanUnloadNow
-	DllRegisterServer = endfieldimex64.dll.DllRegisterServer
-	DllUnregisterServer = endfieldimex64.dll.DllUnregisterServer
